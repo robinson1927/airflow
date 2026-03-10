@@ -1,0 +1,890 @@
+[2026-02-15T20:41:09.304+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:41:09.307+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:41:09.309+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:09.308+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:41:09.397+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:41:09.640+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:09.640+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:primer_dag
+[2026-02-15T20:41:09.653+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:09.653+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:primer_dag
+[2026-02-15T20:41:09.663+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:09.662+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:primer_dag
+[2026-02-15T20:41:09.664+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:09.664+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:41:09.676+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:09.676+0000] {dag.py:3058} INFO - Creating ORM DAG for primer_dag
+[2026-02-15T20:41:09.691+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:09.691+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:41:09.719+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.419 seconds
+[2026-02-15T20:41:40.061+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:41:40.064+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:41:40.067+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:40.066+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:41:40.107+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:41:40.139+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:40.139+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:41:40.165+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:41:40.165+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:41:40.192+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.136 seconds
+[2026-02-15T20:42:10.319+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:42:10.321+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:42:10.324+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:42:10.324+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:42:10.368+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:42:10.415+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:42:10.415+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:42:10.448+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:42:10.448+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:42:10.473+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.161 seconds
+[2026-02-15T20:42:40.706+0000] {processor.py:161} INFO - Started process (PID=186) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:42:40.708+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:42:40.710+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:42:40.710+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:42:40.757+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:42:40.805+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:42:40.805+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:42:40.846+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:42:40.846+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:42:40.874+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.174 seconds
+[2026-02-15T20:43:10.971+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:43:10.973+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:43:10.975+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:43:10.975+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:43:11.022+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:43:11.060+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:43:11.059+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:43:11.091+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:43:11.090+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:43:11.119+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.153 seconds
+[2026-02-15T20:43:41.372+0000] {processor.py:161} INFO - Started process (PID=196) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:43:41.374+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:43:41.376+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:43:41.375+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:43:41.424+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:43:41.472+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:43:41.471+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:43:41.502+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:43:41.502+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:43:41.533+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.166 seconds
+[2026-02-15T20:44:11.780+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:44:11.782+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:44:11.784+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:44:11.783+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:44:11.830+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:44:11.872+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:44:11.871+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:44:11.901+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:44:11.900+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:44:11.929+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.153 seconds
+[2026-02-15T20:44:42.048+0000] {processor.py:161} INFO - Started process (PID=206) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:44:42.050+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:44:42.053+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:44:42.052+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:44:42.099+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:44:42.131+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:44:42.130+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:44:42.157+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:44:42.157+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:44:42.184+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.140 seconds
+[2026-02-15T20:45:12.393+0000] {processor.py:161} INFO - Started process (PID=211) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:45:12.395+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:45:12.396+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:45:12.396+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:45:12.426+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:45:12.461+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:45:12.461+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:45:12.497+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:45:12.497+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:45:12.525+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.136 seconds
+[2026-02-15T20:45:42.705+0000] {processor.py:161} INFO - Started process (PID=216) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:45:42.706+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:45:42.708+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:45:42.708+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:45:42.747+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:45:42.789+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:45:42.789+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:45:42.821+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:45:42.821+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:45:42.849+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.151 seconds
+[2026-02-15T20:46:13.121+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:46:13.124+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:46:13.126+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:46:13.125+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:46:13.183+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:46:13.222+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:46:13.221+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:46:13.249+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:46:13.249+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:46:13.279+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.162 seconds
+[2026-02-15T20:46:43.360+0000] {processor.py:161} INFO - Started process (PID=226) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:46:43.362+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:46:43.363+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:46:43.363+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:46:43.405+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:46:43.442+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:46:43.442+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:46:43.469+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:46:43.469+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:46:43.495+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.139 seconds
+[2026-02-15T20:47:13.836+0000] {processor.py:161} INFO - Started process (PID=231) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:47:13.839+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:47:13.845+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:47:13.842+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:47:13.957+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:47:13.945+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 21, in <module>
+    primera_funcion = PythonOperator(
+NameError: name 'PythonOperator' is not defined
+[2026-02-15T20:47:13.961+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:47:13.999+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.169 seconds
+[2026-02-15T20:47:44.092+0000] {processor.py:161} INFO - Started process (PID=236) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:47:44.094+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:47:44.096+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:47:44.096+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:47:44.132+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:47:44.127+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 21, in <module>
+    primera_funcion = PythonOperator(
+NameError: name 'PythonOperator' is not defined
+[2026-02-15T20:47:44.135+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:47:44.163+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.077 seconds
+[2026-02-15T20:48:14.396+0000] {processor.py:161} INFO - Started process (PID=241) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:48:14.399+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:48:14.401+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:48:14.401+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:48:14.453+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:48:14.443+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 21, in <module>
+    primera_funcion = PythonOperator(
+NameError: name 'PythonOperator' is not defined
+[2026-02-15T20:48:14.457+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:48:14.486+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.095 seconds
+[2026-02-15T20:48:35.647+0000] {processor.py:161} INFO - Started process (PID=246) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:48:35.649+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:48:35.650+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:48:35.650+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:48:35.720+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:48:35.709+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:48:35.724+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:48:35.751+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.107 seconds
+[2026-02-15T20:49:05.913+0000] {processor.py:161} INFO - Started process (PID=251) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:49:05.915+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:49:05.917+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:49:05.917+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:49:05.951+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:49:05.941+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:49:05.954+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:49:05.979+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.069 seconds
+[2026-02-15T20:49:36.159+0000] {processor.py:161} INFO - Started process (PID=256) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:49:36.161+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:49:36.163+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:49:36.162+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:49:36.191+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:49:36.186+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:49:36.193+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:49:36.221+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.066 seconds
+[2026-02-15T20:50:06.455+0000] {processor.py:161} INFO - Started process (PID=261) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:50:06.457+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:50:06.459+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:50:06.459+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:50:06.488+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:50:06.483+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:50:06.490+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:50:06.516+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.064 seconds
+[2026-02-15T20:50:36.734+0000] {processor.py:161} INFO - Started process (PID=266) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:50:36.737+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:50:36.739+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:50:36.739+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:50:36.785+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:50:36.776+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:50:36.789+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:50:36.822+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.093 seconds
+[2026-02-15T20:51:07.037+0000] {processor.py:161} INFO - Started process (PID=271) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:51:07.038+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:51:07.040+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:51:07.040+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:51:07.069+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:51:07.062+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:51:07.071+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:51:07.100+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.067 seconds
+[2026-02-15T20:51:37.459+0000] {processor.py:161} INFO - Started process (PID=276) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:51:37.461+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:51:37.463+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:51:37.462+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:51:37.494+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:51:37.486+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:51:37.498+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:51:37.539+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.084 seconds
+[2026-02-15T20:52:07.780+0000] {processor.py:161} INFO - Started process (PID=281) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:52:07.782+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:52:07.784+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:52:07.784+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:52:07.841+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:52:07.830+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:52:07.844+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:52:07.871+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.095 seconds
+[2026-02-15T20:52:38.131+0000] {processor.py:161} INFO - Started process (PID=286) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:52:38.132+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:52:38.134+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:52:38.134+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:52:38.164+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:52:38.157+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:52:38.166+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:52:38.192+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.065 seconds
+[2026-02-15T20:53:08.388+0000] {processor.py:161} INFO - Started process (PID=291) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:53:08.389+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:53:08.391+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:53:08.390+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:53:08.429+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:53:08.420+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:53:08.431+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:53:08.450+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.067 seconds
+[2026-02-15T20:53:38.769+0000] {processor.py:161} INFO - Started process (PID=296) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:53:38.772+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:53:38.775+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:53:38.774+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:53:38.824+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:53:38.807+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:53:38.829+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:53:38.867+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.101 seconds
+[2026-02-15T20:54:09.049+0000] {processor.py:161} INFO - Started process (PID=301) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:54:09.051+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:54:09.052+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:54:09.052+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:54:09.084+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:54:09.076+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:54:09.087+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:54:09.105+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.059 seconds
+[2026-02-15T20:54:39.338+0000] {processor.py:161} INFO - Started process (PID=306) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:54:39.341+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:54:39.343+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:54:39.343+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:54:39.372+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:54:39.367+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:54:39.374+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:54:39.396+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.061 seconds
+[2026-02-15T20:55:09.660+0000] {processor.py:161} INFO - Started process (PID=311) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:09.662+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:55:09.664+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:09.663+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:09.697+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:09.690+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/Dag_etl_finance.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 2, in <module>
+    from airflow.operators.python_operator import pythonOperator
+ImportError: cannot import name 'pythonOperator' from 'airflow.operators.python_operator' (unknown location)
+[2026-02-15T20:55:09.699+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:09.725+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.068 seconds
+[2026-02-15T20:55:10.748+0000] {processor.py:161} INFO - Started process (PID=316) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:10.749+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:55:10.750+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:10.750+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:10.818+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:10.941+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:10.941+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:55:10.961+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:10.961+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:55:10.995+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.250 seconds
+[2026-02-15T20:55:41.057+0000] {processor.py:161} INFO - Started process (PID=321) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:41.059+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:55:41.060+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:41.060+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:41.087+0000] {processor.py:840} INFO - DAG(s) 'primer_dag' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:41.113+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:41.112+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:55:41.131+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:41.131+0000] {dag.py:3823} INFO - Setting next_dagrun for primer_dag to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:55:41.168+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.114 seconds
+[2026-02-15T20:55:56.256+0000] {processor.py:161} INFO - Started process (PID=326) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:56.257+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:55:56.259+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:56.259+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:56.322+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:55:56.411+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:56.411+0000] {override.py:1769} INFO - Created Permission View: can read on DAG:Dag_etl_finance
+[2026-02-15T20:55:56.424+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:56.423+0000] {override.py:1769} INFO - Created Permission View: can edit on DAG:Dag_etl_finance
+[2026-02-15T20:55:56.431+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:56.431+0000] {override.py:1769} INFO - Created Permission View: can delete on DAG:Dag_etl_finance
+[2026-02-15T20:55:56.432+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:56.432+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:55:56.443+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:56.443+0000] {dag.py:3058} INFO - Creating ORM DAG for Dag_etl_finance
+[2026-02-15T20:55:56.455+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:55:56.455+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:55:56.485+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.232 seconds
+[2026-02-15T20:56:26.672+0000] {processor.py:161} INFO - Started process (PID=331) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:56:26.674+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:56:26.675+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:56:26.675+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:56:26.709+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:56:26.739+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:56:26.738+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:56:26.759+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:56:26.759+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:56:26.788+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.119 seconds
+[2026-02-15T20:56:57.039+0000] {processor.py:161} INFO - Started process (PID=336) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:56:57.041+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:56:57.043+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:56:57.042+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:56:57.082+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:56:57.114+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:56:57.114+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:56:57.140+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:56:57.140+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-14 00:00:00+00:00, run_after=2026-02-15 00:00:00+00:00
+[2026-02-15T20:56:57.168+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.132 seconds
+[2026-02-15T20:57:27.315+0000] {processor.py:161} INFO - Started process (PID=345) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:57:27.316+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:57:27.318+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:57:27.317+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:57:27.352+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:57:27.378+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:57:27.377+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:57:27.399+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:57:27.399+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T20:57:27.422+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.110 seconds
+[2026-02-15T20:57:57.678+0000] {processor.py:161} INFO - Started process (PID=350) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:57:57.679+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:57:57.680+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:57:57.680+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:57:57.715+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:57:57.742+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:57:57.742+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:57:57.764+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:57:57.764+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T20:57:57.796+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.122 seconds
+[2026-02-15T20:58:27.982+0000] {processor.py:161} INFO - Started process (PID=355) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:58:27.984+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:58:27.985+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:58:27.985+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:58:28.017+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:58:28.051+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:58:28.051+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:58:28.074+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:58:28.074+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T20:58:28.103+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.124 seconds
+[2026-02-15T20:58:58.392+0000] {processor.py:161} INFO - Started process (PID=360) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:58:58.394+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:58:58.395+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:58:58.394+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:58:58.440+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:58:58.467+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:58:58.466+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:58:58.489+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:58:58.489+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T20:58:58.515+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.126 seconds
+[2026-02-15T20:59:28.683+0000] {processor.py:161} INFO - Started process (PID=365) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:59:28.685+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:59:28.686+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:59:28.686+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:59:28.727+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:59:28.763+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:59:28.763+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:59:28.791+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:59:28.791+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T20:59:28.822+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.144 seconds
+[2026-02-15T20:59:59.175+0000] {processor.py:161} INFO - Started process (PID=370) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:59:59.177+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T20:59:59.178+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:59:59.178+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:59:59.220+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T20:59:59.255+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:59:59.254+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T20:59:59.278+0000] {logging_mixin.py:188} INFO - [2026-02-15T20:59:59.277+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T20:59:59.304+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.132 seconds
+[2026-02-15T21:00:29.467+0000] {processor.py:161} INFO - Started process (PID=375) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:00:29.469+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:00:29.471+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:00:29.471+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:00:29.510+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:00:29.537+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:00:29.537+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:00:29.559+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:00:29.559+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:00:29.581+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.118 seconds
+[2026-02-15T21:00:59.871+0000] {processor.py:161} INFO - Started process (PID=380) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:00:59.874+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:00:59.875+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:00:59.875+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:00:59.916+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:00:59.943+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:00:59.943+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:00:59.967+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:00:59.966+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:00:59.991+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.123 seconds
+[2026-02-15T21:01:30.200+0000] {processor.py:161} INFO - Started process (PID=385) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:01:30.202+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:01:30.204+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:01:30.203+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:01:30.240+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:01:30.268+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:01:30.268+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:01:30.337+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:01:30.337+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:01:30.359+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.162 seconds
+[2026-02-15T21:02:00.539+0000] {processor.py:161} INFO - Started process (PID=390) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:02:00.540+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:02:00.542+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:02:00.542+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:02:00.578+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:02:00.610+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:02:00.610+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:02:00.632+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:02:00.631+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:02:00.656+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.121 seconds
+[2026-02-15T21:02:30.916+0000] {processor.py:161} INFO - Started process (PID=395) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:02:30.918+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:02:30.921+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:02:30.921+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:02:30.963+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:02:31.001+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:02:31.001+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:02:31.032+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:02:31.032+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:02:31.057+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.143 seconds
+[2026-02-15T21:02:45.104+0000] {processor.py:161} INFO - Started process (PID=400) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:02:45.106+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:02:45.108+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:02:45.107+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:02:45.162+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:02:45.265+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:02:45.265+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:02:45.284+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:02:45.284+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:02:45.313+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.212 seconds
+[2026-02-15T21:03:15.500+0000] {processor.py:161} INFO - Started process (PID=405) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:03:15.502+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:03:15.503+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:03:15.503+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:03:15.537+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:03:15.562+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:03:15.561+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:03:15.585+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:03:15.585+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:03:15.608+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.111 seconds
+[2026-02-15T21:03:45.916+0000] {processor.py:161} INFO - Started process (PID=410) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:03:45.918+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:03:45.920+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:03:45.920+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:03:45.964+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:03:45.994+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:03:45.994+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:03:46.018+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:03:46.017+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:03:46.047+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.134 seconds
+[2026-02-15T21:03:53.034+0000] {processor.py:161} INFO - Started process (PID=415) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:03:53.036+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:03:53.038+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:03:53.037+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:03:53.099+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:03:53.124+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:03:53.124+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:03:53.144+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:03:53.143+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:03:53.175+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.144 seconds
+[2026-02-15T21:04:23.525+0000] {processor.py:161} INFO - Started process (PID=420) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:04:23.528+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:04:23.530+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:04:23.529+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:04:23.575+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:04:23.611+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:04:23.611+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:04:23.639+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:04:23.639+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:04:23.670+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.149 seconds
+[2026-02-15T21:04:53.820+0000] {processor.py:161} INFO - Started process (PID=425) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:04:53.823+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:04:53.825+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:04:53.824+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:04:53.881+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:04:53.923+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:04:53.923+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:04:53.950+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:04:53.950+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:04:53.982+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.167 seconds
+[2026-02-15T21:05:24.556+0000] {processor.py:161} INFO - Started process (PID=430) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:05:24.566+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:05:24.576+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:05:24.572+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:05:24.752+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:05:24.963+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:05:24.961+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:05:25.048+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:05:25.048+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:05:25.139+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.628 seconds
+[2026-02-15T21:05:56.609+0000] {processor.py:161} INFO - Started process (PID=435) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:05:56.627+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:05:56.655+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:05:56.642+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:05:57.340+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:05:57.651+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:05:57.649+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:05:57.877+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:05:57.874+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:05:58.073+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 1.493 seconds
+[2026-02-15T21:06:28.636+0000] {processor.py:161} INFO - Started process (PID=440) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:06:28.639+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:06:28.642+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:06:28.641+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:06:28.692+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:06:28.727+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:06:28.727+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:06:28.754+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:06:28.753+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:06:28.780+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.153 seconds
+[2026-02-15T21:06:58.887+0000] {processor.py:161} INFO - Started process (PID=445) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:06:58.889+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:06:58.890+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:06:58.890+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:06:58.934+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:06:58.964+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:06:58.963+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:06:58.987+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:06:58.987+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:06:59.016+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.132 seconds
+[2026-02-15T21:07:29.182+0000] {processor.py:161} INFO - Started process (PID=450) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:07:29.184+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:07:29.186+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:07:29.186+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:07:29.228+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:07:29.256+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:07:29.256+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:07:29.278+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:07:29.278+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:07:29.304+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.126 seconds
+[2026-02-15T21:07:59.600+0000] {processor.py:161} INFO - Started process (PID=455) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:07:59.602+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:07:59.603+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:07:59.603+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:07:59.636+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:07:59.666+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:07:59.666+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:07:59.686+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:07:59.686+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:07:59.716+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.120 seconds
+[2026-02-15T21:08:29.899+0000] {processor.py:161} INFO - Started process (PID=460) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:08:29.900+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:08:29.902+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:08:29.902+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:08:29.937+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:08:29.968+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:08:29.968+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:08:29.991+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:08:29.991+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:08:30.015+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.120 seconds
+[2026-02-15T21:09:00.307+0000] {processor.py:161} INFO - Started process (PID=465) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:09:00.309+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:09:00.311+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:09:00.310+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:09:00.351+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:09:00.380+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:09:00.379+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:09:00.402+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:09:00.401+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:09:00.426+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.122 seconds
+[2026-02-15T21:09:30.589+0000] {processor.py:161} INFO - Started process (PID=470) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:09:30.590+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:09:30.591+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:09:30.591+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:09:30.617+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:09:30.643+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:09:30.642+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:09:30.664+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:09:30.664+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:09:30.687+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.101 seconds
+[2026-02-15T21:10:01.031+0000] {processor.py:161} INFO - Started process (PID=475) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:10:01.033+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:10:01.034+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:10:01.034+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:10:01.069+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:10:01.096+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:10:01.095+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:10:01.120+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:10:01.119+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:10:01.144+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.115 seconds
+[2026-02-15T21:10:31.347+0000] {processor.py:161} INFO - Started process (PID=480) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:10:31.349+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:10:31.350+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:10:31.350+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:10:31.386+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:10:31.411+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:10:31.411+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:10:31.433+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:10:31.432+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:10:31.452+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.109 seconds
+[2026-02-15T21:11:01.740+0000] {processor.py:161} INFO - Started process (PID=485) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:11:01.742+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:11:01.743+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:11:01.743+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:11:01.781+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:11:01.807+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:11:01.806+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:11:01.826+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:11:01.826+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:11:01.851+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.113 seconds
+[2026-02-15T21:11:32.118+0000] {processor.py:161} INFO - Started process (PID=490) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:11:32.121+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:11:32.124+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:11:32.124+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:11:32.171+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:11:32.214+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:11:32.214+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:11:32.247+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:11:32.246+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:11:32.282+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.169 seconds
+[2026-02-15T21:12:02.435+0000] {processor.py:161} INFO - Started process (PID=495) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:12:02.438+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:12:02.439+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:12:02.439+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:12:02.473+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:12:02.501+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:12:02.501+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:12:02.526+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:12:02.525+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:12:02.552+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.119 seconds
+[2026-02-15T21:12:32.886+0000] {processor.py:161} INFO - Started process (PID=500) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:12:32.888+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:12:32.889+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:12:32.889+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:12:32.939+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:12:32.971+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:12:32.971+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:12:32.992+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:12:32.992+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:12:33.024+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.142 seconds
+[2026-02-15T21:13:03.177+0000] {processor.py:161} INFO - Started process (PID=505) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:13:03.178+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:13:03.180+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:13:03.179+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:13:03.216+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:13:03.244+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:13:03.244+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:13:03.265+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:13:03.265+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:13:03.303+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.130 seconds
+[2026-02-15T21:13:33.619+0000] {processor.py:161} INFO - Started process (PID=510) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:13:33.620+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:13:33.622+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:13:33.621+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:13:33.653+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:13:33.678+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:13:33.677+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:13:33.697+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:13:33.697+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:13:33.722+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.105 seconds
+[2026-02-15T21:14:03.907+0000] {processor.py:161} INFO - Started process (PID=515) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:14:03.909+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:14:03.910+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:14:03.910+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:14:03.946+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:14:03.974+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:14:03.974+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:14:03.996+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:14:03.996+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:14:04.020+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.116 seconds
+[2026-02-15T21:14:34.337+0000] {processor.py:161} INFO - Started process (PID=520) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:14:34.339+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:14:34.340+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:14:34.340+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:14:34.378+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:14:34.407+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:14:34.407+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:14:34.430+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:14:34.429+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:14:34.460+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.126 seconds
+[2026-02-15T21:15:04.640+0000] {processor.py:161} INFO - Started process (PID=525) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:15:04.642+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:15:04.643+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:15:04.643+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:15:04.678+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:15:04.706+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:15:04.706+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:15:04.728+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:15:04.728+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:15:04.749+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.113 seconds
+[2026-02-15T21:15:35.070+0000] {processor.py:161} INFO - Started process (PID=530) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:15:35.072+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:15:35.073+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:15:35.073+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:15:35.106+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:15:35.133+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:15:35.133+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:15:35.153+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:15:35.153+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:15:35.177+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.109 seconds
+[2026-02-15T21:16:05.373+0000] {processor.py:161} INFO - Started process (PID=535) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:16:05.374+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:16:05.375+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:16:05.375+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:16:05.408+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:16:05.431+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:16:05.431+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:16:05.454+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:16:05.453+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:16:05.474+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.104 seconds
+[2026-02-15T21:39:06.353+0000] {processor.py:161} INFO - Started process (PID=542) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:39:06.356+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:39:06.359+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:39:06.358+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:39:06.543+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:39:06.707+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:39:06.706+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:39:06.898+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:39:06.898+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:39:07.034+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.687 seconds
+[2026-02-15T21:39:37.450+0000] {processor.py:161} INFO - Started process (PID=549) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:39:37.452+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:39:37.454+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:39:37.454+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:39:37.496+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:39:37.522+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:39:37.522+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:39:37.544+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:39:37.543+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:39:37.567+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.120 seconds
+[2026-02-15T21:40:07.866+0000] {processor.py:161} INFO - Started process (PID=554) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:40:07.867+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:40:07.870+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:40:07.869+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:40:07.908+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:40:07.936+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:40:07.936+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:40:07.959+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:40:07.959+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:40:07.981+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.118 seconds
+[2026-02-15T21:40:38.148+0000] {processor.py:161} INFO - Started process (PID=559) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:40:38.150+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:40:38.152+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:40:38.152+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:40:38.197+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:40:38.231+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:40:38.231+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:40:38.256+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:40:38.255+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:40:38.283+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.138 seconds
+[2026-02-15T21:41:08.554+0000] {processor.py:161} INFO - Started process (PID=564) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:41:08.556+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:41:08.558+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:41:08.557+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:41:08.593+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:41:08.621+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:41:08.621+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:41:08.642+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:41:08.642+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:41:08.667+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.116 seconds
+[2026-02-15T21:41:38.822+0000] {processor.py:161} INFO - Started process (PID=569) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:41:38.824+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:41:38.826+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:41:38.826+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:41:38.866+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:41:38.898+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:41:38.898+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:41:38.921+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:41:38.921+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:41:38.958+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.139 seconds
+[2026-02-15T21:42:09.188+0000] {processor.py:161} INFO - Started process (PID=580) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:42:09.190+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:42:09.192+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:42:09.192+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:42:09.227+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:42:09.249+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:42:09.249+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:42:09.267+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:42:09.267+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:42:09.290+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.104 seconds
+[2026-02-15T21:42:39.530+0000] {processor.py:161} INFO - Started process (PID=585) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:42:39.531+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:42:39.533+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:42:39.533+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:42:39.570+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:42:39.596+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:42:39.596+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:42:39.616+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:42:39.615+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:42:39.639+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.112 seconds
+[2026-02-15T21:43:09.930+0000] {processor.py:161} INFO - Started process (PID=590) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:43:09.932+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:43:09.934+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:43:09.934+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:43:09.969+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:43:09.993+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:43:09.993+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:43:10.012+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:43:10.012+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:43:10.035+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.108 seconds
+[2026-02-15T21:43:40.220+0000] {processor.py:161} INFO - Started process (PID=595) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:43:40.222+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:43:40.224+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:43:40.223+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:43:40.265+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:43:40.291+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:43:40.291+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:43:40.311+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:43:40.310+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:43:40.335+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.117 seconds
+[2026-02-15T21:44:10.651+0000] {processor.py:161} INFO - Started process (PID=600) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:44:10.652+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:44:10.654+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:44:10.653+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:44:10.690+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:44:10.715+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:44:10.715+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:44:10.735+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:44:10.734+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:44:10.758+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.110 seconds
+[2026-02-15T21:44:40.937+0000] {processor.py:161} INFO - Started process (PID=605) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:44:40.940+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:44:40.941+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:44:40.941+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:44:40.984+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:44:41.022+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:44:41.021+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:44:41.058+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:44:41.058+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:44:41.133+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.200 seconds
+[2026-02-15T21:45:11.354+0000] {processor.py:161} INFO - Started process (PID=616) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:45:11.355+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:45:11.356+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:45:11.356+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:45:11.389+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:45:11.413+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:45:11.413+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:45:11.432+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:45:11.432+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:45:11.454+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.105 seconds
+[2026-02-15T21:45:41.758+0000] {processor.py:161} INFO - Started process (PID=621) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:45:41.760+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:45:41.763+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:45:41.762+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:45:41.804+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:45:41.834+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:45:41.833+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:45:41.858+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:45:41.858+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:45:41.888+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.133 seconds
+[2026-02-15T21:46:12.051+0000] {processor.py:161} INFO - Started process (PID=626) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:46:12.052+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:46:12.054+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:46:12.054+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:46:12.093+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:46:12.123+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:46:12.123+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:46:12.146+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:46:12.146+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:46:12.172+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.125 seconds
+[2026-02-15T21:46:42.429+0000] {processor.py:161} INFO - Started process (PID=631) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:46:42.431+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:46:42.432+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:46:42.432+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:46:42.466+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:46:42.491+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:46:42.491+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:46:42.514+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:46:42.513+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:46:42.536+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.109 seconds
+[2026-02-15T21:47:12.765+0000] {processor.py:161} INFO - Started process (PID=636) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:47:12.767+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:47:12.770+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:47:12.769+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:47:12.824+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:47:12.862+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:47:12.861+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:47:12.894+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:47:12.894+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:47:12.940+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.180 seconds
+[2026-02-15T21:47:43.129+0000] {processor.py:161} INFO - Started process (PID=641) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:47:43.131+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:47:43.133+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:47:43.133+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:47:43.171+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:47:43.198+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:47:43.198+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:47:43.221+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:47:43.220+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:47:43.256+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.132 seconds
+[2026-02-15T21:48:13.581+0000] {processor.py:161} INFO - Started process (PID=646) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:48:13.582+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:48:13.584+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:48:13.584+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:48:13.622+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:48:13.646+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:48:13.646+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:48:13.666+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:48:13.666+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:48:13.688+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.110 seconds
+[2026-02-15T21:48:43.895+0000] {processor.py:161} INFO - Started process (PID=651) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:48:43.897+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:48:43.900+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:48:43.899+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:48:43.949+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:48:43.982+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:48:43.982+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:48:44.007+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:48:44.007+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:48:44.038+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.150 seconds
+[2026-02-15T21:49:14.241+0000] {processor.py:161} INFO - Started process (PID=656) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:49:14.242+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:49:14.244+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:49:14.244+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:49:14.293+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:49:14.325+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:49:14.325+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:49:14.353+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:49:14.352+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:49:14.374+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.137 seconds
+[2026-02-15T21:49:44.580+0000] {processor.py:161} INFO - Started process (PID=661) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:49:44.582+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:49:44.584+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:49:44.583+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:49:44.625+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:49:44.649+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:49:44.649+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:49:44.669+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:49:44.669+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:49:44.696+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.118 seconds
+[2026-02-15T21:50:14.921+0000] {processor.py:161} INFO - Started process (PID=666) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:50:14.923+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:50:14.925+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:50:14.924+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:50:14.962+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:50:14.988+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:50:14.988+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:50:15.012+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:50:15.012+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:50:15.040+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.122 seconds
+[2026-02-15T21:50:45.265+0000] {processor.py:161} INFO - Started process (PID=671) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:50:45.267+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:50:45.268+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:50:45.268+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:50:45.305+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:50:45.330+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:50:45.330+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:50:45.352+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:50:45.352+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:50:45.379+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.118 seconds
+[2026-02-15T21:56:29.114+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:56:29.118+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:56:29.120+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:56:29.120+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:56:29.176+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:56:29.520+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:56:29.520+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:56:29.549+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:56:29.549+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:56:29.585+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.480 seconds
+[2026-02-15T21:56:59.906+0000] {processor.py:161} INFO - Started process (PID=176) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:56:59.908+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:56:59.910+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:56:59.910+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:56:59.948+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:56:59.981+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:56:59.981+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:57:00.004+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:57:00.004+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:57:00.033+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.133 seconds
+[2026-02-15T21:57:30.212+0000] {processor.py:161} INFO - Started process (PID=181) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:57:30.214+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:57:30.217+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:57:30.216+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:57:30.285+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:57:30.333+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:57:30.333+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:57:30.358+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:57:30.357+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:57:30.380+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.173 seconds
+[2026-02-15T21:58:00.607+0000] {processor.py:161} INFO - Started process (PID=186) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:58:00.608+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:58:00.610+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:58:00.610+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:58:00.658+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:58:00.699+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:58:00.698+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:58:00.727+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:58:00.727+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:58:00.751+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.149 seconds
+[2026-02-15T21:58:30.909+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:58:30.911+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:58:30.912+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:58:30.912+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:58:30.953+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:58:30.984+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:58:30.983+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:58:31.008+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:58:31.008+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:58:31.032+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.128 seconds
+[2026-02-15T21:59:01.310+0000] {processor.py:161} INFO - Started process (PID=196) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:59:01.312+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:59:01.313+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:59:01.313+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:59:01.347+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:59:01.376+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:59:01.376+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:59:01.397+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:59:01.397+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:59:01.425+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.119 seconds
+[2026-02-15T21:59:31.611+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:59:31.613+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T21:59:31.614+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:59:31.614+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:59:31.649+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T21:59:31.677+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:59:31.676+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T21:59:31.698+0000] {logging_mixin.py:188} INFO - [2026-02-15T21:59:31.698+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T21:59:31.722+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.114 seconds
+[2026-02-15T22:00:02.028+0000] {processor.py:161} INFO - Started process (PID=206) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:00:02.030+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T22:00:02.031+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:00:02.031+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:00:02.066+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:00:02.094+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:00:02.093+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T22:00:02.115+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:00:02.115+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T22:00:02.139+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.114 seconds
+[2026-02-15T22:00:32.318+0000] {processor.py:161} INFO - Started process (PID=211) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:00:32.320+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T22:00:32.321+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:00:32.321+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:00:32.354+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:00:32.381+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:00:32.380+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T22:00:32.401+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:00:32.401+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T22:00:32.424+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.109 seconds
+[2026-02-15T22:01:02.713+0000] {processor.py:161} INFO - Started process (PID=216) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:01:02.714+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T22:01:02.715+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:01:02.715+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:01:02.751+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:01:02.777+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:01:02.777+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T22:01:02.798+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:01:02.797+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T22:01:02.823+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.113 seconds
+[2026-02-15T22:01:33.012+0000] {processor.py:161} INFO - Started process (PID=221) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:01:33.014+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T22:01:33.016+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:01:33.015+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:01:33.066+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:01:33.111+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:01:33.110+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T22:01:33.149+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:01:33.149+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T22:01:33.181+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.174 seconds
+[2026-02-15T22:02:03.427+0000] {processor.py:161} INFO - Started process (PID=226) to work on /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:02:03.429+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/Dag_etl_finance.py for tasks to queue
+[2026-02-15T22:02:03.430+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:02:03.430+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:02:03.462+0000] {processor.py:840} INFO - DAG(s) 'Dag_etl_finance' retrieved from /opt/airflow/dags/Dag_etl_finance.py
+[2026-02-15T22:02:03.488+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:02:03.488+0000] {dag.py:3036} INFO - Sync 1 DAGs
+[2026-02-15T22:02:03.508+0000] {logging_mixin.py:188} INFO - [2026-02-15T22:02:03.507+0000] {dag.py:3823} INFO - Setting next_dagrun for Dag_etl_finance to 2026-02-15 00:00:00+00:00, run_after=2026-02-16 00:00:00+00:00
+[2026-02-15T22:02:03.532+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/Dag_etl_finance.py took 0.108 seconds
