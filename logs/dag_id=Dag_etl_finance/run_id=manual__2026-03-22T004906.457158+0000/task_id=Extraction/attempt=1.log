@@ -1,0 +1,24 @@
+[2026-03-22T00:49:07.484+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Dag_etl_finance.Extraction manual__2026-03-22T00:49:06.457158+00:00 [queued]>
+[2026-03-22T00:49:07.495+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Dag_etl_finance.Extraction manual__2026-03-22T00:49:06.457158+00:00 [queued]>
+[2026-03-22T00:49:07.496+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-22T00:49:07.510+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): Extraction> on 2026-03-22 00:49:06.457158+00:00
+[2026-03-22T00:49:07.515+0000] {standard_task_runner.py:60} INFO - Started process 488 to run task
+[2026-03-22T00:49:07.520+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'Dag_etl_finance', 'Extraction', 'manual__2026-03-22T00:49:06.457158+00:00', '--job-id', '15', '--raw', '--subdir', 'DAGS_FOLDER/Dag_etl_finance.py', '--cfg-path', '/tmp/tmpq7m2udxi']
+[2026-03-22T00:49:07.523+0000] {standard_task_runner.py:88} INFO - Job 15: Subtask Extraction
+[2026-03-22T00:49:07.608+0000] {task_command.py:423} INFO - Running <TaskInstance: Dag_etl_finance.Extraction manual__2026-03-22T00:49:06.457158+00:00 [running]> on host 4d5380004bb8
+[2026-03-22T00:49:07.700+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Dag_etl_finance' AIRFLOW_CTX_TASK_ID='Extraction' AIRFLOW_CTX_EXECUTION_DATE='2026-03-22T00:49:06.457158+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-22T00:49:06.457158+00:00'
+[2026-03-22T00:49:07.702+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 29, in Extraction
+    session = session or requests.Session()
+UnboundLocalError: local variable 'session' referenced before assignment
+[2026-03-22T00:49:07.726+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=Dag_etl_finance, task_id=Extraction, execution_date=20260322T004906, start_date=20260322T004907, end_date=20260322T004907
+[2026-03-22T00:49:07.774+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 15 for task Extraction (local variable 'session' referenced before assignment; 488)
+[2026-03-22T00:49:07.814+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-03-22T00:49:07.837+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check
