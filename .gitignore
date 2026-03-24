@@ -1,0 +1,19 @@
+#Datos
+logs/
+*.log
+
+# Datos
+data/raw/
+data/processed/
+
+# Entornos
+.env
+venv/
+
+# Archivos temporales
+*.tmp
+*.swp
+
+# Parquet / JSON
+*.parquet
+*.json
