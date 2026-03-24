@@ -1,0 +1,27 @@
+[2026-03-23T22:14:15.102+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Dag_etl_finance.Transformation manual__2026-03-23T22:14:11.294372+00:00 [queued]>
+[2026-03-23T22:14:15.114+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Dag_etl_finance.Transformation manual__2026-03-23T22:14:11.294372+00:00 [queued]>
+[2026-03-23T22:14:15.115+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-23T22:14:15.132+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): Transformation> on 2026-03-23 22:14:11.294372+00:00
+[2026-03-23T22:14:15.138+0000] {standard_task_runner.py:60} INFO - Started process 818 to run task
+[2026-03-23T22:14:15.142+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'Dag_etl_finance', 'Transformation', 'manual__2026-03-23T22:14:11.294372+00:00', '--job-id', '110', '--raw', '--subdir', 'DAGS_FOLDER/Dag_etl_finance.py', '--cfg-path', '/tmp/tmphx1cr0uk']
+[2026-03-23T22:14:15.145+0000] {standard_task_runner.py:88} INFO - Job 110: Subtask Transformation
+[2026-03-23T22:14:15.218+0000] {task_command.py:423} INFO - Running <TaskInstance: Dag_etl_finance.Transformation manual__2026-03-23T22:14:11.294372+00:00 [running]> on host e16427f760f9
+[2026-03-23T22:14:15.433+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Dag_etl_finance' AIRFLOW_CTX_TASK_ID='Transformation' AIRFLOW_CTX_EXECUTION_DATE='2026-03-23T22:14:11.294372+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-23T22:14:11.294372+00:00'
+[2026-03-23T22:14:15.592+0000] {logging_mixin.py:188} INFO - [-] Error en transformación: name 'tiempo_ejecucion' is not defined
+[2026-03-23T22:14:15.594+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 140, in Transformation
+    data_sorted , type_alg, execution_time = alg.selection_Sort_O(data_list)
+  File "/opt/airflow/dags/algorithms/algorithms.py", line 29, in selection_Sort_O
+    tiempo_formateado = time.strftime("%H:%M:%S", time.gmtime(tiempo_ejecucion))
+NameError: name 'tiempo_ejecucion' is not defined
+[2026-03-23T22:14:15.622+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=Dag_etl_finance, task_id=Transformation, execution_date=20260323T221411, start_date=20260323T221415, end_date=20260323T221415
+[2026-03-23T22:14:15.632+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 110 for task Transformation (name 'tiempo_ejecucion' is not defined; 818)
+[2026-03-23T22:14:15.679+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-03-23T22:14:15.701+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

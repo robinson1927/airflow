@@ -1,0 +1,31 @@
+[2026-03-24T02:43:50.503+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Dag_etl_finance.Load manual__2026-03-24T02:43:35.322164+00:00 [queued]>
+[2026-03-24T02:43:50.521+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Dag_etl_finance.Load manual__2026-03-24T02:43:35.322164+00:00 [queued]>
+[2026-03-24T02:43:50.522+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-24T02:43:50.553+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): Load> on 2026-03-24 02:43:35.322164+00:00
+[2026-03-24T02:43:50.563+0000] {standard_task_runner.py:60} INFO - Started process 4653 to run task
+[2026-03-24T02:43:50.570+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'Dag_etl_finance', 'Load', 'manual__2026-03-24T02:43:35.322164+00:00', '--job-id', '194', '--raw', '--subdir', 'DAGS_FOLDER/Dag_etl_finance.py', '--cfg-path', '/tmp/tmphp6v0s56']
+[2026-03-24T02:43:50.574+0000] {standard_task_runner.py:88} INFO - Job 194: Subtask Load
+[2026-03-24T02:43:50.744+0000] {task_command.py:423} INFO - Running <TaskInstance: Dag_etl_finance.Load manual__2026-03-24T02:43:35.322164+00:00 [running]> on host e16427f760f9
+[2026-03-24T02:43:51.152+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Dag_etl_finance' AIRFLOW_CTX_TASK_ID='Load' AIRFLOW_CTX_EXECUTION_DATE='2026-03-24T02:43:35.322164+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-24T02:43:35.322164+00:00'
+[2026-03-24T02:43:51.289+0000] {base.py:83} INFO - Using connection ID 'CON_PG4' for task execution.
+[2026-03-24T02:44:05.753+0000] {logging_mixin.py:188} INFO - [-] Error al cargar datos: extra data after last expected column
+CONTEXT:  COPY yahoo_processed_data, line 10041: "2021-01-04 14:30:00,1609770600,AMZN,"Amazon.com, Inc.",USD,1d,163.5,163.60000610351562,157.201004028..."
+[2026-03-24T02:44:05.756+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 260, in Load
+    cursor.copy_from(
+psycopg2.errors.BadCopyFileFormat: extra data after last expected column
+CONTEXT:  COPY yahoo_processed_data, line 10041: "2021-01-04 14:30:00,1609770600,AMZN,"Amazon.com, Inc.",USD,1d,163.5,163.60000610351562,157.201004028..."
+
+[2026-03-24T02:44:05.785+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=Dag_etl_finance, task_id=Load, execution_date=20260324T024335, start_date=20260324T024350, end_date=20260324T024405
+[2026-03-24T02:44:05.815+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 194 for task Load (extra data after last expected column
+CONTEXT:  COPY yahoo_processed_data, line 10041: "2021-01-04 14:30:00,1609770600,AMZN,"Amazon.com, Inc.",USD,1d,163.5,163.60000610351562,157.201004028..."
+; 4653)
+[2026-03-24T02:44:05.844+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-03-24T02:44:05.868+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

@@ -1,0 +1,32 @@
+[2026-03-24T02:43:38.634+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Dag_etl_finance.Extraction manual__2026-03-24T02:43:35.322164+00:00 [queued]>
+[2026-03-24T02:43:38.663+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Dag_etl_finance.Extraction manual__2026-03-24T02:43:35.322164+00:00 [queued]>
+[2026-03-24T02:43:38.665+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-24T02:43:38.704+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): Extraction> on 2026-03-24 02:43:35.322164+00:00
+[2026-03-24T02:43:38.719+0000] {standard_task_runner.py:60} INFO - Started process 4643 to run task
+[2026-03-24T02:43:38.727+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'Dag_etl_finance', 'Extraction', 'manual__2026-03-24T02:43:35.322164+00:00', '--job-id', '192', '--raw', '--subdir', 'DAGS_FOLDER/Dag_etl_finance.py', '--cfg-path', '/tmp/tmp4tbr948p']
+[2026-03-24T02:43:38.734+0000] {standard_task_runner.py:88} INFO - Job 192: Subtask Extraction
+[2026-03-24T02:43:38.902+0000] {task_command.py:423} INFO - Running <TaskInstance: Dag_etl_finance.Extraction manual__2026-03-24T02:43:35.322164+00:00 [running]> on host e16427f760f9
+[2026-03-24T02:43:39.460+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Dag_etl_finance' AIRFLOW_CTX_TASK_ID='Extraction' AIRFLOW_CTX_EXECUTION_DATE='2026-03-24T02:43:35.322164+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-24T02:43:35.322164+00:00'
+[2026-03-24T02:43:40.107+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para EC
+[2026-03-24T02:43:40.308+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para CIB
+[2026-03-24T02:43:40.583+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para AVAL
+[2026-03-24T02:43:40.875+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para VOO
+[2026-03-24T02:43:41.187+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para QQQ
+[2026-03-24T02:43:41.431+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para AAPL
+[2026-03-24T02:43:41.700+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para MSFT
+[2026-03-24T02:43:41.950+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para GOOGL
+[2026-03-24T02:43:42.118+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para AMZN
+[2026-03-24T02:43:42.457+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para NVDA
+[2026-03-24T02:43:42.726+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para META
+[2026-03-24T02:43:43.016+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para TSLA
+[2026-03-24T02:43:43.231+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para JPM
+[2026-03-24T02:43:43.662+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para V
+[2026-03-24T02:43:43.981+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para WMT
+[2026-03-24T02:43:44.231+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para JNJ
+[2026-03-24T02:43:44.543+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para PG
+[2026-03-24T02:43:44.851+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para XOM
+[2026-03-24T02:43:45.080+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para UNH
+[2026-03-24T02:43:46.101+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-24T02:43:46.138+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=Dag_etl_finance, task_id=Extraction, execution_date=20260324T024335, start_date=20260324T024338, end_date=20260324T024346
+[2026-03-24T02:43:46.230+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-24T02:43:46.292+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

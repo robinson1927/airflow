@@ -1,0 +1,16 @@
+[2026-03-23T23:07:30.091+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Dag_etl_finance.Extraction manual__2026-03-23T23:07:27.896800+00:00 [queued]>
+[2026-03-23T23:07:30.107+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Dag_etl_finance.Extraction manual__2026-03-23T23:07:27.896800+00:00 [queued]>
+[2026-03-23T23:07:30.109+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-23T23:07:30.134+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): Extraction> on 2026-03-23 23:07:27.896800+00:00
+[2026-03-23T23:07:30.147+0000] {standard_task_runner.py:60} INFO - Started process 1625 to run task
+[2026-03-23T23:07:30.159+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'Dag_etl_finance', 'Extraction', 'manual__2026-03-23T23:07:27.896800+00:00', '--job-id', '131', '--raw', '--subdir', 'DAGS_FOLDER/Dag_etl_finance.py', '--cfg-path', '/tmp/tmphtepk0iz']
+[2026-03-23T23:07:30.167+0000] {standard_task_runner.py:88} INFO - Job 131: Subtask Extraction
+[2026-03-23T23:07:30.307+0000] {task_command.py:423} INFO - Running <TaskInstance: Dag_etl_finance.Extraction manual__2026-03-23T23:07:27.896800+00:00 [running]> on host e16427f760f9
+[2026-03-23T23:07:30.714+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Dag_etl_finance' AIRFLOW_CTX_TASK_ID='Extraction' AIRFLOW_CTX_EXECUTION_DATE='2026-03-23T23:07:27.896800+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-23T23:07:27.896800+00:00'
+[2026-03-23T23:07:31.138+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para AAPL
+[2026-03-23T23:07:31.140+0000] {logging_mixin.py:188} INFO - <Response [200]>
+[2026-03-23T23:07:31.191+0000] {logging_mixin.py:188} INFO - [+] Datos guardados en: /opt/***/dags/data/raw/raw_data.json
+[2026-03-23T23:07:31.195+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-23T23:07:31.231+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=Dag_etl_finance, task_id=Extraction, execution_date=20260323T230727, start_date=20260323T230730, end_date=20260323T230731
+[2026-03-23T23:07:31.301+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-23T23:07:31.356+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

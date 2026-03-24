@@ -1,0 +1,29 @@
+[2026-03-24T01:45:35.809+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Dag_etl_finance.Load manual__2026-03-24T01:28:41.450080+00:00 [queued]>
+[2026-03-24T01:45:35.821+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Dag_etl_finance.Load manual__2026-03-24T01:28:41.450080+00:00 [queued]>
+[2026-03-24T01:45:35.822+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-24T01:45:35.838+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): Load> on 2026-03-24 01:28:41.450080+00:00
+[2026-03-24T01:45:35.845+0000] {standard_task_runner.py:60} INFO - Started process 3947 to run task
+[2026-03-24T01:45:35.849+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'Dag_etl_finance', 'Load', 'manual__2026-03-24T01:28:41.450080+00:00', '--job-id', '191', '--raw', '--subdir', 'DAGS_FOLDER/Dag_etl_finance.py', '--cfg-path', '/tmp/tmp1imdnlie']
+[2026-03-24T01:45:35.852+0000] {standard_task_runner.py:88} INFO - Job 191: Subtask Load
+[2026-03-24T01:45:35.932+0000] {task_command.py:423} INFO - Running <TaskInstance: Dag_etl_finance.Load manual__2026-03-24T01:28:41.450080+00:00 [running]> on host e16427f760f9
+[2026-03-24T01:45:36.200+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Dag_etl_finance' AIRFLOW_CTX_TASK_ID='Load' AIRFLOW_CTX_EXECUTION_DATE='2026-03-24T01:28:41.450080+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-24T01:28:41.450080+00:00'
+[2026-03-24T01:45:36.301+0000] {logging_mixin.py:188} INFO - [+] DataFrame cargado: (23845, 11)
+[2026-03-24T01:45:36.315+0000] {base.py:83} INFO - Using connection ID 'CON_PG4' for task execution.
+[2026-03-24T02:22:37.431+0000] {logging_mixin.py:188} INFO - [-] Error al cargar datos: SSL SYSCALL error: EOF detected
+[2026-03-24T02:22:37.439+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/Dag_etl_finance.py", line 276, in Load
+    cursor.executemany(insert_query, records)
+psycopg2.OperationalError: SSL SYSCALL error: EOF detected
+
+[2026-03-24T02:22:37.546+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=Dag_etl_finance, task_id=Load, execution_date=20260324T012841, start_date=20260324T014535, end_date=20260324T022237
+[2026-03-24T02:22:37.585+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 191 for task Load (SSL SYSCALL error: EOF detected
+; 3947)
+[2026-03-24T02:22:37.696+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2026-03-24T02:24:41.480+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

@@ -1,0 +1,18 @@
+[2026-03-24T01:07:35.364+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: Dag_etl_finance.Extraction manual__2026-03-24T01:07:34.084195+00:00 [queued]>
+[2026-03-24T01:07:35.373+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: Dag_etl_finance.Extraction manual__2026-03-24T01:07:34.084195+00:00 [queued]>
+[2026-03-24T01:07:35.374+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2026-03-24T01:07:35.390+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): Extraction> on 2026-03-24 01:07:34.084195+00:00
+[2026-03-24T01:07:35.396+0000] {standard_task_runner.py:60} INFO - Started process 3387 to run task
+[2026-03-24T01:07:35.399+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'Dag_etl_finance', 'Extraction', 'manual__2026-03-24T01:07:34.084195+00:00', '--job-id', '178', '--raw', '--subdir', 'DAGS_FOLDER/Dag_etl_finance.py', '--cfg-path', '/tmp/tmpegm9fxs_']
+[2026-03-24T01:07:35.402+0000] {standard_task_runner.py:88} INFO - Job 178: Subtask Extraction
+[2026-03-24T01:07:35.481+0000] {task_command.py:423} INFO - Running <TaskInstance: Dag_etl_finance.Extraction manual__2026-03-24T01:07:34.084195+00:00 [running]> on host e16427f760f9
+[2026-03-24T01:07:35.716+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='Dag_etl_finance' AIRFLOW_CTX_TASK_ID='Extraction' AIRFLOW_CTX_EXECUTION_DATE='2026-03-24T01:07:34.084195+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-03-24T01:07:34.084195+00:00'
+[2026-03-24T01:07:36.339+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para EC
+[2026-03-24T01:07:36.526+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para CIB
+[2026-03-24T01:07:36.690+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para AVAL
+[2026-03-24T01:07:36.870+0000] {logging_mixin.py:188} INFO -     [+] Datos obtenidos exitosamente para VOO
+[2026-03-24T01:07:36.998+0000] {logging_mixin.py:188} INFO -     [-] Error HTTP 404 para CSPX.MI
+[2026-03-24T01:07:37.003+0000] {python.py:201} INFO - Done. Returned value was: None
+[2026-03-24T01:07:37.012+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=Dag_etl_finance, task_id=Extraction, execution_date=20260324T010734, start_date=20260324T010735, end_date=20260324T010737
+[2026-03-24T01:07:37.066+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2026-03-24T01:07:37.090+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
