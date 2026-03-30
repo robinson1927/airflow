@@ -5,24 +5,69 @@
 ![Flask](https://img.shields.io/badge/Flask-3.0-black.svg)
 ![Arquitectura](https://img.shields.io/badge/Architecture-Pipes_%26_Filters-orange.svg)
 
-Este proyecto implementa un pipeline de datos (ETL) orquestado con Apache Airflow y un motor de análisis algorítmico desarrollado desde cero. Procesa un histórico de 5 años de un portafolio de 20 activos financieros (acciones y ETFs globales) con el propósito de evaluar empíricamente la complejidad computacional de diversos algoritmos clásicos de ordenamiento y estructuras de datos.
 
-> **Nota :** cumpliendo con los requerimientos del proyecto, **no se utilizan librerías de alto nivel** (como `pandas` o `yfinance`) para la extracción de datos ni para la ejecución de algoritmos. 
+Este repositorio contiene un proyecto diseñado para ejecutar un pipeline de datos ETL (Extracción, Transformación y Carga) centrado en datos financieros.
 
----
+# Estructura
 
+La estructura del repositorio está organizada de la siguiente manera:
 
+```text
+airflow/
+├── .env                              # Variables de entorno para la configuración local
+├── .gitignore                        # Archivos y carpetas ignorados por Git
+├── docker-compose.yml                # Configuración de contenedores Docker para levantar Airflow
+├── README.md                         # Documentación del proyecto
+├── requirements.txt                  # Dependencias de Python del proyecto
+├── dags/                             # Carpeta principal de flujos de trabajo de Airflow
+│   ├── Dag_etl_finance.py            # El DAG principal que orquesta el proceso ETL
+│   ├── __pycache__/                  # Archivos compilados de Python
+│   ├── algorithms/                   # Lógica personalizada y algoritmos
+│   │   ├── algorithms.py             # Funciones de procesamiento de datos
+│   │   └── __pycache__/
+│   └── data/                         # Almacenamiento local de datos del pipeline
+│       ├── raw/                      
+│       │   └── raw_data.json         # Datos crudos extraídos (fase de Extracción)
+│       └── processed/                
+│           └── processed_data.parquet# Datos limpios y procesados (fase de Transformación)
+└── logs/                             # Registros de ejecución y auditoría de Airflow
+    ├── dag_id=Dag_etl_finance/       # Logs específicos de las ejecuciones del DAG financiero
+    │   ├── run_id=manual__.../       # Logs de ejecuciones manuales
+    │   │   ├── task_id=Extraction/   # Logs de la tarea de extracción
+    │   │   ├── task_id=Transformation/ # Logs de la tarea de transformación
+    │   │   └── task_id=Load/         # Logs de la tarea de carga
+    │   └── run_id=scheduled__.../    # Logs de ejecuciones programadas
+    ├── dag_processor_manager/        # Logs del administrador de procesos de DAGs
+    │   └── dag_processor_manager.log
+    └── scheduler/                    # Logs del planificador de Airflow organizados por fecha
+```
+# 1. Análisis 
 
-## Arquitectura del sistema
+## 1.1 Configuración y despliegue 
 
-El sistema utiliza una **Arquitectura en Capas** combinada con el patrón **Pipes and Filters** para el ETL, orquestado mediante **Apache Airflow** en contenedores Docker.
+**Docker:** el proyecto está preparado para ser ejecutado en contenedores a través de docker-compose.yml. Este es el estándar moderno para levantar los distintos servicios de Apache Airflow (como el webserver, el scheduler y la base de datos).
 
-1. **Orquestación (Airflow):** Programa y monitorea las tareas del ETL.
-2. **Extractor Filter:** Peticiones HTTP directas (API JSON v8), parsing manual y generación de archivos CSV.
-3. **Transformer Filter:** Alineación temporal (Calendario) e interpolación algorítmica (*Forward Fill* manual) para corregir desalineaciones por días festivos en distintos mercados.
-4. **Domain Engine (Algoritmos):** Implementación pura en Python de 12 métodos de ordenamiento y uso de un **Min-Heap ($k=15$)** para extraer los picos de volumen con complejidad $O(n \log k)$.
-5. **Capa de Presentación:** Dashboard web dinámico servido por **Flask** y renderizado con **Chart.js**.
+**Dependencias:** las librerías de Python necesarias se manejan a través del archivo requirements.txt.
 
----
+**Variables de entorno:** los secretos o configuraciones locales del entorno se gestionan de forma segura en el archivo .env.
 
+## 1.2 Lógica del negocio y orquestación (dags/)
 
+**Orquestador  (Dag_etl_finance.py):** es el archivo central (DAG) que define y coordina el orden de ejecución de las tareas. Está dividido claramente en tres fases principales: Extraction, Transformation y Load.
+
+**Algoritmos  (algorithms/algorithms.py):** una excelente práctica implementada en este proyecto es la externalización de la lógica de negocio. Las funciones de procesamiento de datos se mantienen en este módulo y se importan al DAG, manteniéndolo limpio y fácil de leer.
+
+**Gestión de datos (data/):** El flujo extrae información y la guarda temporalmente en formato (JSON) en data/raw/. Tras el procesamiento, almacena el resultado final y optimizado en formato columnar (Parquet) en data/processed/.
+
+## 1.3 Monitoreo (logs/)
+
+El directorio de logs contiene un historial detallado de las ejecuciones del flujo Dag_etl_finance.
+
+El sistema registra tanto las pruebas manuales (run_id=manual__...) como las ejecuciones automáticas programadas (run_id=scheduled__...).
+
+Cada fase individual del ETL (Extracción, Transformación, Carga) genera su propio archivo de registro, lo que facilita la identificación de errores, la depuración y el monitoreo continuo del pipeline.
+
+# 2. Análisis algorítmico
+
+## 2.1 Tim Sort
+TimSort es un algoritmo híbrido que divide el arreglo en bloques pequeños ("Runs", usualmente de tamaño 32), los ordena localmente con **Insertion Sort**, y luego los fusiona iterativamente de abajo hacia arriba utilizando **Merge Sort**
