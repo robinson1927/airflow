@@ -25,25 +25,4 @@ El sistema utiliza una **Arquitectura en Capas** combinada con el patrón **Pipe
 
 ---
 
-## 📂 Estructura del Repositorio
 
-```text
-financial_analysis_system/
-│
-├── dags/                       # Directorio mapeado a Apache Airflow
-│   ├── Dag_etl_finance.py      # Definición del DAG y tareas ETL
-│   ├── algorithms/             # Motor de algoritmos puro
-│   │   └── algorithms.py       # (Sorts, Min-Heap, Benchmarker)
-│   └── data/                   # Almacenamiento local (Volumen Docker)
-│       ├── raw/                # Archivos JSON parseados manualmente a CSV
-│       ├── processed/          # Series interpoladas y alineadas (.parquet/.csv)
-│       └── master_dataset/     # Dataset final consolidado
-│
-├── webapp/                     # Capa de presentación Visual
-│   ├── app.py                  # Servidor backend Flask
-│   ├── templates/              # Vistas HTML (Dashboard)
-│   └── static/                 # Archivos CSS y scripts JS (Chart.js)
-│
-├── docker-compose.yml          # Infraestructura de Apache Airflow
-├── requirements.txt            # Dependencias estrictas (requests, flask)
-└── README.md
